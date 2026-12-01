@@ -3,12 +3,12 @@
         {
             "method": "Binance",
             "currency": "USD",
-            "per_kk": 0.19
+            "per_kk": 0.18
         },
         {
             "method": "Paypal",
             "currency": "USD",
-            "per_kk": 0.2
+            "per_kk": 0.19
         }
     ],
     "min_order_kk": null,
