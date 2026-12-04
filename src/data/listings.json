@@ -128,19 +128,5 @@
         "image": "/listings/acc-47.jpg",
         "price": "650KK",
         "listed_at": "2026-10-14"
-    },
-    {
-        "id": "acc-55",
-        "category": "Magic",
-        "level": 178,
-        "stats": {
-            "melee": 331,
-            "distance": 326,
-            "magic": 603,
-            "defense": 501
-        },
-        "image": "/listings/acc-55.jpg",
-        "price": "1.6KKK",
-        "listed_at": "2026-12-03"
     }
 ]
