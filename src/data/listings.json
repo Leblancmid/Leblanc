@@ -112,5 +112,19 @@
         "image": "/listings/acc-47.jpg",
         "price": "650KK",
         "listed_at": "2026-10-14"
+    },
+    {
+        "id": "acc-56",
+        "category": "Distance",
+        "level": 556,
+        "stats": {
+            "melee": 513,
+            "distance": 610,
+            "magic": 465,
+            "defense": 548
+        },
+        "image": "/listings/acc-56.png",
+        "price": "1.1KKK",
+        "listed_at": "2026-12-07"
     }
 ]
