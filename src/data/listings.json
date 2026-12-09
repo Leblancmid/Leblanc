@@ -15,6 +15,21 @@
         "featured": true
     },
     {
+        "id": "acc-57",
+        "category": "Melee",
+        "level": 690,
+        "stats": {
+            "melee": 649,
+            "distance": 502,
+            "magic": 394,
+            "defense": 584
+        },
+        "image": "/listings/acc-57.png",
+        "price": "2.2KKK",
+        "listed_at": "2026-12-09",
+        "featured": true
+    },
+    {
         "id": "acc-43",
         "category": "Distance",
         "level": 684,
@@ -42,8 +57,7 @@
             "defense": 550
         },
         "image": "/listings/acc-42.jpg",
-        "listed_at": "2026-10-01",
-        "featured": true
+        "listed_at": "2026-10-01"
     },
     {
         "id": "acc-50",
