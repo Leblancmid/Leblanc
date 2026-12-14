@@ -1,5 +1,20 @@
 [
     {
+        "id": "acc-58",
+        "category": "Magic",
+        "level": 758,
+        "stats": {
+            "melee": 349,
+            "distance": 232,
+            "magic": 673,
+            "defense": 604
+        },
+        "image": "/listings/acc-58.jpg",
+        "price": "4.4KKK",
+        "listed_at": "2026-12-14",
+        "featured": true
+    },
+    {
         "id": "acc-54",
         "category": "Magic",
         "level": 732,
@@ -41,10 +56,7 @@
         },
         "image": "/listings/acc-43.jpg",
         "price": "2.4KKK",
-        "listed_at": "2026-10-01",
-        "featured": true,
-        "price_was": "2.5KKK",
-        "price_dropped_at": "2026-11-26"
+        "listed_at": "2026-10-01"
     },
     {
         "id": "acc-42",
@@ -126,19 +138,5 @@
         "image": "/listings/acc-47.jpg",
         "price": "650KK",
         "listed_at": "2026-10-14"
-    },
-    {
-        "id": "acc-56",
-        "category": "Distance",
-        "level": 556,
-        "stats": {
-            "melee": 513,
-            "distance": 610,
-            "magic": 465,
-            "defense": 548
-        },
-        "image": "/listings/acc-56.png",
-        "price": "1.1KKK",
-        "listed_at": "2026-12-07"
     }
 ]
