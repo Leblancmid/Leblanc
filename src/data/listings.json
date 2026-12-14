@@ -72,6 +72,20 @@
         "listed_at": "2026-10-01"
     },
     {
+        "id": "acc-60",
+        "category": "Melee",
+        "level": 670,
+        "stats": {
+            "melee": 603,
+            "distance": 398,
+            "magic": 319,
+            "defense": 539
+        },
+        "image": "/listings/acc-60.jpg",
+        "price": "1.1KKK",
+        "listed_at": "2026-12-14"
+    },
+    {
         "id": "acc-50",
         "category": "Magic",
         "level": 658,
@@ -138,5 +152,19 @@
         "image": "/listings/acc-47.jpg",
         "price": "650KK",
         "listed_at": "2026-10-14"
+    },
+    {
+        "id": "acc-59",
+        "category": "Magic",
+        "level": 532,
+        "stats": {
+            "melee": 298,
+            "distance": 311,
+            "magic": 587,
+            "defense": 504
+        },
+        "image": "/listings/acc-59.jpg",
+        "price": "750KK",
+        "listed_at": "2026-12-14"
     }
 ]
