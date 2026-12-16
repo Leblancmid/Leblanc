@@ -30,21 +30,6 @@
         "featured": true
     },
     {
-        "id": "acc-57",
-        "category": "Melee",
-        "level": 690,
-        "stats": {
-            "melee": 649,
-            "distance": 502,
-            "magic": 394,
-            "defense": 584
-        },
-        "image": "/listings/acc-57.png",
-        "price": "2.2KKK",
-        "listed_at": "2026-12-09",
-        "featured": true
-    },
-    {
         "id": "acc-43",
         "category": "Distance",
         "level": 684,
@@ -56,7 +41,21 @@
         },
         "image": "/listings/acc-43.jpg",
         "price": "2.4KKK",
-        "listed_at": "2026-10-01"
+        "listed_at": "2026-10-01",
+        "featured": true
+    },
+    {
+        "id": "acc-62",
+        "category": "Melee",
+        "level": 679,
+        "stats": {
+            "melee": 698,
+            "distance": 411,
+            "magic": 440,
+            "defense": 594
+        },
+        "image": "/listings/acc-62.jpg",
+        "listed_at": "2026-12-16"
     },
     {
         "id": "acc-42",
@@ -99,6 +98,20 @@
         "listed_at": "2026-11-14"
     },
     {
+        "id": "acc-61",
+        "category": "Melee",
+        "level": 650,
+        "stats": {
+            "melee": 604,
+            "distance": 459,
+            "magic": 303,
+            "defense": 552
+        },
+        "image": "/listings/acc-61.jpg",
+        "price": "1.1KKK",
+        "listed_at": "2026-12-16"
+    },
+    {
         "id": "acc-3",
         "category": "Distance",
         "level": 644,
@@ -122,8 +135,10 @@
             "defense": 586
         },
         "image": "/listings/acc-53.jpg",
-        "price": "3.3KKK",
-        "listed_at": "2026-11-25"
+        "price": "3.2KKK",
+        "listed_at": "2026-11-25",
+        "price_was": "3.3KKK",
+        "price_dropped_at": "2026-12-16"
     },
     {
         "id": "acc-44",

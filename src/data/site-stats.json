@@ -1,9 +1,14 @@
 {
     "accounts_sold": 35,
-    "gold_trades": 139,
+    "gold_trades": 141,
     "avg_days_to_sell": 19,
     "tracking_since": "2026-07",
     "recent_sold": [
+        {
+            "level": 649,
+            "category": "Melee",
+            "sold_on": "2026-12-11"
+        },
         {
             "level": 660,
             "category": "Distance",
@@ -38,11 +43,6 @@
             "level": 583,
             "category": "Distance",
             "sold_on": "2026-10-10"
-        },
-        {
-            "level": 514,
-            "category": "Distance",
-            "sold_on": "2026-10-05"
         }
     ],
     "reply_minutes": 462
