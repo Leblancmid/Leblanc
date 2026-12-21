@@ -10,11 +10,11 @@
             "defense": 604
         },
         "image": "/listings/acc-58.jpg",
-        "price": "4.2KKK",
+        "price": "4KKK",
         "listed_at": "2026-12-14",
         "featured": true,
-        "price_was": "4.4KKK",
-        "price_dropped_at": "2026-12-17"
+        "price_was": "4.2KKK",
+        "price_dropped_at": "2026-12-21"
     },
     {
         "id": "acc-54",
@@ -166,8 +166,10 @@
             "defense": 478
         },
         "image": "/listings/acc-47.jpg",
-        "price": "650KK",
-        "listed_at": "2026-10-14"
+        "price": "630KK",
+        "listed_at": "2026-10-14",
+        "price_was": "650KK",
+        "price_dropped_at": "2026-12-21"
     },
     {
         "id": "acc-59",
@@ -180,7 +182,9 @@
             "defense": 504
         },
         "image": "/listings/acc-59.jpg",
-        "price": "750KK",
-        "listed_at": "2026-12-14"
+        "price": "700KK",
+        "listed_at": "2026-12-14",
+        "price_was": "750KK",
+        "price_dropped_at": "2026-12-21"
     }
 ]
