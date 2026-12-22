@@ -42,9 +42,11 @@
             "defense": 567
         },
         "image": "/listings/acc-43.jpg",
-        "price": "2.4KKK",
+        "price": "2.3KKK",
         "listed_at": "2026-10-01",
-        "featured": true
+        "featured": true,
+        "price_was": "2.4KKK",
+        "price_dropped_at": "2026-12-22"
     },
     {
         "id": "acc-62",
@@ -83,6 +85,7 @@
             "defense": 555
         },
         "image": "/listings/acc-50.jpg",
+        "price": "1.9KKK",
         "listed_at": "2026-11-14"
     },
     {
