@@ -1,9 +1,19 @@
 {
-    "accounts_sold": 35,
-    "gold_trades": 143,
-    "avg_days_to_sell": 19,
+    "accounts_sold": 37,
+    "gold_trades": 144,
+    "avg_days_to_sell": 20,
     "tracking_since": "2026-07",
     "recent_sold": [
+        {
+            "level": 630,
+            "category": "Magic",
+            "sold_on": "2026-12-23"
+        },
+        {
+            "level": 561,
+            "category": "Distance",
+            "sold_on": "2026-12-23"
+        },
         {
             "level": 649,
             "category": "Melee",
@@ -33,16 +43,6 @@
             "level": 641,
             "category": "Magic",
             "sold_on": "2026-10-14"
-        },
-        {
-            "level": 657,
-            "category": "Distance",
-            "sold_on": "2026-10-13"
-        },
-        {
-            "level": 583,
-            "category": "Distance",
-            "sold_on": "2026-10-10"
         }
     ],
     "reply_minutes": 353
